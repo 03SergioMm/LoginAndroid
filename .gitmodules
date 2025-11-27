@@ -1,0 +1,6 @@
+[submodule "front"]
+	path = front
+	url = https://github.com/03SergioMm/Login_android.git
+[submodule "back"]
+	path = back
+	url = https://github.com/03SergioMm/ApiLoginAndroid.git
